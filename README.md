@@ -6,7 +6,7 @@ A sanitized, zero-config Discord bot template based on Divine-Buddha.
 
 Built with discord.js v14, better-sqlite3, Express, and Passport Discord OAuth. Includes moderation, casino economy, leveling, modmail tickets, giveaways, birthdays, reminders, reaction roles, and a web-based config dashboard.
 
-> ⚠️ This is a community template, not a plug-and-play product. Server-specific configuration (guild IDs, channel IDs, role names, hardcoded staff references) has been removed and replaced with database-driven settings and .env placeholders. Use it as a starting point for your own Discord server, or hire me to customize it for you.
+> ⚠️ This is a community template, not a plug-and-play product. Server-specific configuration (guild IDs, channel IDs, role names, hardcoded staff references) has been removed and replaced with database-driven settings and .env placeholders. Use it as a starting point for your own Discord server.
 
 ---
 
@@ -34,6 +34,7 @@ Built with discord.js v14, better-sqlite3, Express, and Passport Discord OAuth. 
 
 ## Repository structure
 
+```text
 commands/         Slash command files (one per command)
 events/           Discord client events (ready, interactionCreate, etc.)
 lib/              Shared logic: database, leveling, economy, logging, process handlers
@@ -43,20 +44,25 @@ test/             Unit tests (node --test)
 .env.example      Copy to .env and fill in your values
 index.js          Bot entry point
 deploy-commands.js Slash command registration
+```
 
 ## Quick start
 
 ### 1. Clone and install
 
+```bash
 git clone https://github.com/Thefonze74065/discord-community-bot.git
 cd discord-community-bot
 npm install
+```
 
 ### 2. Configure environment
 
 Copy .env.example to .env and fill in your Discord app credentials:
 
+```bash
 cp .env.example .env
+```
 
 Required variables:
 
@@ -74,22 +80,29 @@ Create a Discord application at discord.com/developers/applications and enable t
 
 ### 3. Register slash commands
 
+```bash
 npm run deploy
+```
 
 ### 4. Start the bot
 
+```bash
 npm start
+```
 
 The bot and dashboard start together. Visit http://localhost:3000 (or your BASE_URL) to access the web dashboard.
 
 ### 5. Deploy with Docker
 
+```bash
 docker-compose up -d
+```
 
 A named volume persists database.sqlite across container restarts.
 
 ## Environment variables (.env.example)
 
+```dotenv
 # Discord
 DISCORD_TOKEN=your_bot_token
 CLIENT_ID=your_discord_app_client_id
@@ -108,39 +121,21 @@ SESSION_SECRET=change_this_to_a_random_string
 TTS_API_URL=http://localhost:8004
 NODE_ENV=development
 PORT=3000
+```
 
 ## Testing
 
+```bash
 npm test
+```
 
 Uses Node's built-in test runner (node --test).
 
 ## Linting
 
+```bash
 npm run lint
-
-## Screenshots
-
-Add screenshots here of:
-- The bot in a Discord server (moderation commands, economy games)
-- The web dashboard (login, embed builder, server config)
-- The modmail ticket system
-
----
-
-## Hire me
-
-I built this bot and maintain a production version with unit tests, CI/CD, Docker, and a full web dashboard. I can:
-
-- Install and configure this bot in your Discord server
-- Add custom commands or features specific to your community
-- Set up hosting (Railway, Render, VPS, Docker)
-- Provide ongoing maintenance and updates
-
-Stack: discord.js v14 · JavaScript · SQLite · PostgreSQL · Express · Docker · GitHub Actions
-
-Order a custom Discord bot on VGen https://vgen.co/Thefonze7
-Contact me for a free quote
+```
 
 ---
 
