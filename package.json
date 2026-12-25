@@ -15,7 +15,7 @@
     "discord.js"
   ],
   "author": "",
-  "license": "ISC",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "commonjs",
   "dependencies": {
     "@discordjs/voice": "^0.19.0",

@@ -141,9 +141,9 @@ npm run lint
 
 ## License
 
-ISC License. See LICENSE.
+ISC License with the Commons Clause. See [LICENSE](LICENSE).
 
-You may use this code for your own Discord server(s). You may not resell or redistribute this template as your own product.
+You may use, change and share this code, including on your own Discord servers, as long as you keep the license notice. You may not sell it, or sell a product or service that's substantially this bot.
 
 ---
 
