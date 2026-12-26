@@ -1429,10 +1429,10 @@
                         class="form-control"
                         v-model="config.autoModBadWords"
                         rows="3"
-                        placeholder="rape, ass, hell"
+                        placeholder="word1, word2"
                       ></textarea>
                       <div class="form-text">
-                        Matches whole words only. "rape" will NOT match "grape".
+                        Matches whole words only. "ass" will NOT match "class".
                       </div>
                     </div>
                     <div class="col-12">
@@ -1443,10 +1443,10 @@
                         class="form-control"
                         v-model="config.autoModStrictWords"
                         rows="3"
-                        placeholder="nigg, fagg"
+                        placeholder="word1, word2"
                       ></textarea>
                       <div class="form-text text-danger">
-                        Matches ANY part of a word. "rape" WILL match "grape".
+                        Matches ANY part of a word. "ass" WILL match "class".
                         Use with caution.
                       </div>
                     </div>

@@ -86,7 +86,7 @@ CREATE TABLE IF NOT EXISTS guilds (
     logging_ignore_channel_ids TEXT DEFAULT '[]',
     tts_name_overrides TEXT,
     birthday_pronoun_roles TEXT,
-    auto_mod_bad_words TEXT DEFAULT '["nigg","cunt"]',
+    auto_mod_bad_words TEXT DEFAULT '[]',
     auto_mod_strict_words TEXT DEFAULT '[]'
 );
 
